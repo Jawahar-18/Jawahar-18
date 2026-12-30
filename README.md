@@ -38,7 +38,7 @@
 <h2>🚀 Featured projects</h2>
 <p>Open a project to see what I worked on.</p>
 <details open>
-<summary><strong>🏥 Rural Health Connect · Swasthya Setu</strong> — SIH 2026</summary>
+<summary><strong>🏥 Rural Health Connect ·</strong> — SIH 2026</summary>
 <p>Which patients might miss their next follow-up? Our platform predicts that risk to help ASHA workers, doctors and primary health centres decide whom to contact first.</p>
 <p><img alt="React.js" src="https://img.shields.io/badge/React.js-082f49?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-387d22?style=for-the-badge&amp;logo=springboot&amp;logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00618a?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"></p>
 </details>
