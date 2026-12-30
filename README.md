@@ -37,7 +37,7 @@ I’m an Information Technology student building web applications with Java and 
 ## Featured projects
 
 <details open>
-<summary><b>Rural Health Connect</b> &nbsp; · &nbsp;   SIH 2026</summary>
+<summary><b>Rural Health Connect</b> &nbsp; · &nbsp; Swasthya Setu · SIH 2026</summary>
 <p>Which patients are likely to miss a follow-up? Our platform helps ASHA workers, doctors and primary health centres use that risk estimate to prioritise outreach.</p>
 <p><img src="assets/react-js.svg" alt="React.js" height="34"> <img src="assets/spring-boot.svg" alt="Spring Boot" height="34"> <img src="assets/mysql.svg" alt="MySQL" height="34"></p></details>
 
